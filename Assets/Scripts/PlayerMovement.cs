@@ -12,6 +12,7 @@ public Sprite newSprite;
     private float movey;
     private float angle;
     private float rotSpeed = 100f;
+    public int lives = 3;
 
     // Start is called before the first frame update
     void Start()
@@ -42,6 +43,17 @@ public Sprite newSprite;
         else
         {
             spriteRenderer.sprite = originalSprite;
+        }
+    }
+
+    public void LoseLife()
+    {
+        lives--;
+        Debug.Log("Player lost a life! Remaining lives: " + lives);
+        if (lives <= 0)
+        {
+            Debug.Log("Game Over!");
+            Destroy(gameObject);
         }
     }
 }

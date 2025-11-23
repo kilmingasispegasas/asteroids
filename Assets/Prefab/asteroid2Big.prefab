@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: -3122225227610719703}
   m_Layer: 0
   m_Name: asteroid2Big
-  m_TagString: Untagged
+  m_TagString: Asteroid
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

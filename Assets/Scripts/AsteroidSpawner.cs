@@ -49,7 +49,6 @@ public class AsteroidSpawner : MonoBehaviour
 
     public GameObject GetRandomPrefab(GameObject[] prefabs)
     {
-        if (prefabs.Length == 0) return null;
         return prefabs[Random.Range(0, prefabs.Length)];
     }
 }

@@ -55,6 +55,16 @@ public class AsteroidsLogic : MonoBehaviour
             {
                 player.LoseLife();
             }
+            SplitAndDestroy();
+        }
+        else if (other.CompareTag("Bullet"))
+        {
+            Destroy(other);
+            
+            if (ScoreManager.Instance != null)
+            {
+                ScoreManager.Instance.AddScore(20);
+            }
 
             SplitAndDestroy();
         }
